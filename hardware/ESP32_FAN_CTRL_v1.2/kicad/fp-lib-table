@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "FanCtrl")(type "KiCad")(uri "${KIPRJMOD}/FanCtrl.pretty")(options "")(descr "Footprints ESP32 Fan Controller"))
+)

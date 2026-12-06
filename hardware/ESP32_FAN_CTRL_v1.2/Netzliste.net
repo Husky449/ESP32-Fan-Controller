@@ -1,0 +1,5423 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\Cloud\\OneDrive\\Desktop\\ESP32_Fan_Controller_v1.2\\ESP32_Fan_Controller.kicad_sch")
+		(date "2026-12-02T19:35:56")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "ESP32 Lüftersteuerung")
+				(company)
+				(rev "1.1")
+				(date)
+				(source "ESP32_Fan_Controller.kicad_sch")
+				(comment
+					(number "1")
+					(value "Platine 135 x 35 mm, 2 Lagen")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "MPN") "Samsung CL21A106KAYNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21A106KAYNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8dec31b2-a75c-56c0-89bd-8a2f068a0378")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF 50V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C49678")
+				(field
+					(name "MPN") "YAGEO CC0805KRX7R9BB104")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C49678")
+			)
+			(property
+				(name "MPN")
+				(value "YAGEO CC0805KRX7R9BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7eaf8ddc-8914-5753-bf50-6a9987a0d9d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF 50V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C49678")
+				(field
+					(name "MPN") "YAGEO CC0805KRX7R9BB104")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C49678")
+			)
+			(property
+				(name "MPN")
+				(value "YAGEO CC0805KRX7R9BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7f1a6d86-9502-54ec-a9b4-38ae4ed4960d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "22uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "MPN") "Samsung CL21A226MAQNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21A226MAQNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "81a675aa-fdf4-5cae-a592-74ce8055c896")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "22uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C45783")
+				(field
+					(name "MPN") "Samsung CL21A226MAQNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21A226MAQNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "45152a65-3329-5b4d-b99c-1a1d13f83633")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "1uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C28323")
+				(field
+					(name "MPN") "Samsung CL21B105KAFNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C28323")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21B105KAFNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e45ff98e-547f-5841-812e-e1b6aab794a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "1uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C28323")
+				(field
+					(name "MPN") "Samsung CL21B105KAFNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C28323")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21B105KAFNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "287078b9-7376-51a1-bb07-9b5daf9023c7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "1uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C28323")
+				(field
+					(name "MPN") "Samsung CL21B105KAFNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C28323")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21B105KAFNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ecd7d668-fdbd-5ff0-bd89-3c7c8e3782be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "1uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C28323")
+				(field
+					(name "MPN") "Samsung CL21B105KAFNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C28323")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21B105KAFNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2287308-c61e-553c-9498-3456eec8bcc9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100nF 50V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C49678")
+				(field
+					(name "MPN") "YAGEO CC0805KRX7R9BB104")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C49678")
+			)
+			(property
+				(name "MPN")
+				(value "YAGEO CC0805KRX7R9BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "36985c58-9865-533b-8aaf-36290d783754")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "10uF 25V")
+			(footprint "FanCtrl:C_0805")
+			(fields
+				(field
+					(name "LCSC") "C15850")
+				(field
+					(name "MPN") "Samsung CL21A106KAYNNNE")
+				(field
+					(name "Footprint") "FanCtrl:C_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
+			)
+			(property
+				(name "MPN")
+				(value "Samsung CL21A106KAYNNNE")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aaaa228b-85a5-5005-951d-c251c9a7b818")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SS34")
+			(footprint "FanCtrl:D_SMA")
+			(fields
+				(field
+					(name "LCSC") "C8678")
+				(field
+					(name "MPN") "MDD SS34")
+				(field
+					(name "Footprint") "FanCtrl:D_SMA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "D_Schottky")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8678")
+			)
+			(property
+				(name "MPN")
+				(value "MDD SS34")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "453a70e0-32c3-5f81-82e0-4da6aa52d271")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "SMF15A")
+			(footprint "FanCtrl:D_SOD-123F")
+			(fields
+				(field
+					(name "LCSC") "C2900732")
+				(field
+					(name "MPN") "BLUE ROCKET SMF15A")
+				(field
+					(name "Footprint") "FanCtrl:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "D_TVS")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2900732")
+			)
+			(property
+				(name "MPN")
+				(value "BLUE ROCKET SMF15A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d3961da8-34dc-5297-bb18-71ef1ef05840")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "SMF15A")
+			(footprint "FanCtrl:D_SOD-123F")
+			(fields
+				(field
+					(name "LCSC") "C2900732")
+				(field
+					(name "MPN") "BLUE ROCKET SMF15A")
+				(field
+					(name "Footprint") "FanCtrl:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "D_TVS")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2900732")
+			)
+			(property
+				(name "MPN")
+				(value "BLUE ROCKET SMF15A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c5f19f7-ab18-5725-a9bf-82951bb99e5a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "SMF15A")
+			(footprint "FanCtrl:D_SOD-123F")
+			(fields
+				(field
+					(name "LCSC") "C2900732")
+				(field
+					(name "MPN") "BLUE ROCKET SMF15A")
+				(field
+					(name "Footprint") "FanCtrl:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "D_TVS")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2900732")
+			)
+			(property
+				(name "MPN")
+				(value "BLUE ROCKET SMF15A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8497eb39-e104-5d16-b920-b4efee0e7e12")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "SS34")
+			(footprint "FanCtrl:D_SMA")
+			(fields
+				(field
+					(name "LCSC") "C8678")
+				(field
+					(name "MPN") "MDD SS34")
+				(field
+					(name "Footprint") "FanCtrl:D_SMA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "D_Schottky")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8678")
+			)
+			(property
+				(name "MPN")
+				(value "MDD SS34")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f42ed8e5-3ca7-4de6-a075-c0f67f45042c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "1.5A")
+			(footprint "METUPowerLab_Fuses_ChipFuses:1206")
+			(datasheet "https://datasheet.lcsc.com/datasheet/pdf/86a95d06fffe79299a74f0d60816952e.pdf")
+			(description "1.5A Time-Lag Chip Fuse 1206")
+			(fields
+				(field
+					(name "Manufacturer") "BHFUSE")
+				(field
+					(name "Manufacturer Number") "BSMD1206C-1150T")
+				(field
+					(name "Current Rating") "1.5A")
+				(field
+					(name "Voltage Rating") "72V")
+				(field
+					(name "Breaking Capacity") "50A @ 72VDC, 150A @ 32VDC, 300A @ 24VDC")
+				(field
+					(name "Resistance - Initial") "216 mOhm")
+				(field
+					(name "Type") "Time-Lag")
+				(field
+					(name "Mounting Type") "Surface Mount")
+				(field
+					(name "Package") "1206 (3216 Metric)")
+				(field
+					(name "Digi-Key Number")
+				)
+				(field
+					(name "Mouser Number")
+				)
+				(field
+					(name "Farnell Number")
+				)
+				(field
+					(name "Özdisan Number")
+				)
+				(field
+					(name "LCSC") "C41367222")
+				(field
+					(name "MPN") "BSMD1206C-1150T")
+				(field
+					(name "Footprint") "METUPowerLab_Fuses_ChipFuses:1206")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/datasheet/pdf/86a95d06fffe79299a74f0d60816952e.pdf")
+				(field
+					(name "Description") "1.5A Time-Lag Chip Fuse 1206")
+			)
+			(libsource
+				(lib "METUPowerLab_Fuses_ChipFuses")
+				(part "BSMD1206C-1150T")
+				(description "1.5A Time-Lag Chip Fuse 1206")
+			)
+			(property
+				(name "Manufacturer")
+				(value "BHFUSE")
+			)
+			(property
+				(name "Manufacturer Number")
+				(value "BSMD1206C-1150T")
+			)
+			(property
+				(name "Current Rating")
+				(value "1.5A")
+			)
+			(property
+				(name "Voltage Rating")
+				(value "72V")
+			)
+			(property
+				(name "Breaking Capacity")
+				(value "50A @ 72VDC, 150A @ 32VDC, 300A @ 24VDC")
+			)
+			(property
+				(name "Resistance - Initial")
+				(value "216 mOhm")
+			)
+			(property
+				(name "Type")
+				(value "Time-Lag")
+			)
+			(property
+				(name "Mounting Type")
+				(value "Surface Mount")
+			)
+			(property
+				(name "Package")
+				(value "1206 (3216 Metric)")
+			)
+			(property
+				(name "Digi-Key Number")
+				(value "")
+			)
+			(property
+				(name "Mouser Number")
+				(value "")
+			)
+			(property
+				(name "Farnell Number")
+				(value "")
+			)
+			(property
+				(name "Özdisan Number")
+				(value "")
+			)
+			(property
+				(name "LCSC")
+				(value "C41367222")
+			)
+			(property
+				(name "MPN")
+				(value "BSMD1206C-1150T")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse chip fuse time-lag slow-blow protection")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b49af3b6-8ff2-4f78-819a-9da9cc848177")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "12V IN")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "75473419-48bc-51d7-a761-a9f60001da36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "FAN1 12V")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "11df84b4-ea60-54ff-a51a-3d50936889ff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "FAN1 0-10V")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f7c0b5ce-00fc-51f2-808b-fd46aca074ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "FAN2 12V")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "291f0ca7-68f3-52a4-8292-ffcbb49566fc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "FAN2 0-10V")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "25562f30-a71f-50d7-909a-d7deeceb4c36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "DS18B20 #1")
+			(footprint "FanCtrl:TerminalBlock_P3.50_3P")
+			(fields
+				(field
+					(name "LCSC") "C466971")
+				(field
+					(name "MPN") "DORABO DB125-3.5-3P-GN-S")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P3.50_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_3")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C466971")
+			)
+			(property
+				(name "MPN")
+				(value "DORABO DB125-3.5-3P-GN-S")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3fb197a5-14f3-5867-adb7-637fc40f44ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J7")
+			(value "DS18B20 #2")
+			(footprint "FanCtrl:TerminalBlock_P3.50_3P")
+			(fields
+				(field
+					(name "LCSC") "C466971")
+				(field
+					(name "MPN") "DORABO DB125-3.5-3P-GN-S")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P3.50_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_3")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C466971")
+			)
+			(property
+				(name "MPN")
+				(value "DORABO DB125-3.5-3P-GN-S")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "41ec09c1-3fcc-5e24-9326-a7b2c77d12ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J8")
+			(value "VOC I2C")
+			(footprint "FanCtrl:TerminalBlock_P3.50_4P")
+			(fields
+				(field
+					(name "LCSC") "C2757925")
+				(field
+					(name "MPN") "DORABO DB125-3.5-4P-GN-S")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P3.50_4P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_4")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2757925")
+			)
+			(property
+				(name "MPN")
+				(value "DORABO DB125-3.5-4P-GN-S")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1d062b6d-b765-58ed-b72c-64039e0bc468")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J9")
+			(value "Qwiic VOC")
+			(footprint "FanCtrl:JST_SH_BM04B-SRSS-TB_Vertical")
+			(fields
+				(field
+					(name "LCSC") "C160390")
+				(field
+					(name "MPN") "JST BM04B-SRSS-TB(LF)(SN)")
+				(field
+					(name "Footprint") "FanCtrl:JST_SH_BM04B-SRSS-TB_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Qwiic")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C160390")
+			)
+			(property
+				(name "MPN")
+				(value "JST BM04B-SRSS-TB(LF)(SN)")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "08a75ad0-06fe-5f10-8321-95a880903944")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "MP")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J11")
+			(value "Buchse 1x15 (EN..VIN)")
+			(footprint "FanCtrl:PinSocket_1x15_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "LCSC") "C124408")
+				(field
+					(name "MPN") "Ckmtw B-2200S15P-A120 (8,5 mm)")
+				(field
+					(name "Footprint") "FanCtrl:PinSocket_1x15_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Buchse_15")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C124408")
+			)
+			(property
+				(name "MPN")
+				(value "Ckmtw B-2200S15P-A120 (8,5 mm)")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c12e578-8678-5f33-9b55-e1bc4f688e86")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J12")
+			(value "Buchse 1x15 (D23..3V3)")
+			(footprint "FanCtrl:PinSocket_1x15_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "LCSC") "C124408")
+				(field
+					(name "MPN") "Ckmtw B-2200S15P-A120 (8,5 mm)")
+				(field
+					(name "Footprint") "FanCtrl:PinSocket_1x15_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Buchse_15")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C124408")
+			)
+			(property
+				(name "MPN")
+				(value "Ckmtw B-2200S15P-A120 (8,5 mm)")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b44be8c-a07d-506e-a7cf-2ea1c386ba03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J13")
+			(value "KLAPPE 12V")
+			(footprint "FanCtrl:TerminalBlock_P5.08_2P")
+			(fields
+				(field
+					(name "LCSC") "C8465")
+				(field
+					(name "MPN") "KANGNEX WJ500V-5.08-2P")
+				(field
+					(name "Footprint") "FanCtrl:TerminalBlock_P5.08_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "Klemme_2")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
+			)
+			(property
+				(name "MPN")
+				(value "KANGNEX WJ500V-5.08-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "08aea72f-d38b-4fdb-a6a5-904ea058e7ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "4.7uH")
+			(footprint "FanCtrl:L_Sunlord_SWPA4030S")
+			(fields
+				(field
+					(name "LCSC") "C57269")
+				(field
+					(name "MPN") "Sunlord SWPA4030S4R7MT")
+				(field
+					(name "Footprint") "FanCtrl:L_Sunlord_SWPA4030S")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "L")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C57269")
+			)
+			(property
+				(name "MPN")
+				(value "Sunlord SWPA4030S4R7MT")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "68a186a0-d2cc-5675-b211-92f0dd9cf3ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "AO4407A")
+			(footprint "FanCtrl:SOIC-8_3.9x4.9mm_P1.27mm")
+			(datasheet "https://www.aosmd.com/res/datasheets/AO4407A.pdf")
+			(description "P-CH MOSFET -30V -12A 13mOhm SO-8")
+			(fields
+				(field
+					(name "LCSC") "C16072")
+				(field
+					(name "MPN") "AOS AO4407A")
+				(field
+					(name "Footprint") "FanCtrl:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.aosmd.com/res/datasheets/AO4407A.pdf")
+				(field
+					(name "Description") "P-CH MOSFET -30V -12A 13mOhm SO-8")
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "FDS9435A")
+				(description "-5.3A Id, -30V Vds, P-Channel MOSFET, 50mOhm Ron, SO-8")
+			)
+			(property
+				(name "LCSC")
+				(value "C16072")
+			)
+			(property
+				(name "MPN")
+				(value "AOS AO4407A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "P-Channel MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "49c33d1c-8ec3-4456-9ed0-1d1bd2b92cdd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "AO3400A")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+			(description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			(fields
+				(field
+					(name "LCSC") "C20917")
+				(field
+					(name "MPN") "AOS AO3400A")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+				(field
+					(name "Description") "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "AO3400A")
+				(description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			)
+			(property
+				(name "LCSC")
+				(value "C20917")
+			)
+			(property
+				(name "MPN")
+				(value "AOS AO3400A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "N-Channel MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0910bc25-5601-4735-99ab-17771fd95743")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "AO3400A")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+			(description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			(fields
+				(field
+					(name "LCSC") "C20917")
+				(field
+					(name "MPN") "AOS AO3400A")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+				(field
+					(name "Description") "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			)
+			(libsource
+				(lib "Transistor_FET")
+				(part "AO3400A")
+				(description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			)
+			(property
+				(name "LCSC")
+				(value "C20917")
+			)
+			(property
+				(name "MPN")
+				(value "AOS AO3400A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "N-Channel MOSFET")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a7a95b36-0d77-4c5b-9873-6673f54ee799")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "161befc9-206e-5054-ab00-9c353061dd5e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e81e6381-dd95-5fb5-a833-0d95cf486543")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "daee5b43-5f4e-59c7-a5db-42ead715fcb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e8049af7-6e81-51a5-a329-5391862cd148")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "22k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17560")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F2202T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17560")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F2202T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "50ccd3d5-6c88-5609-aaee-c38afc9c447b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9620b31-2a90-5502-b9e9-b0838704dd04")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "22k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17560")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F2202T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17560")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F2202T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5e8d1e7b-1bc3-5b23-80eb-6a536cb6dc4f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a617e54e-32c4-5c7d-af0b-07327c5e8a0d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "100R")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17408")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1000T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17408")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1000T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7b750e88-cf6e-5067-a3e6-01f082f962b9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "100R")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17408")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1000T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17408")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1000T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f1913afe-7c05-542b-bcdd-0382fec46237")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "4.7k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17673")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F4701T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17673")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F4701T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "300be18b-c4a3-5ab3-b575-b48a7bb08a13")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "4.7k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17673")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F4701T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17673")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F4701T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6055c5b7-e678-5e85-b82e-c96ce0a4505d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "4.7k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17673")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F4701T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17673")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F4701T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5511cf82-8b67-5056-8b23-527ac3c40a0b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "4.7k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17673")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F4701T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17673")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F4701T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8e4d59aa-ac29-5566-ade0-e2d9ff33aba8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "1M")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17514")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1004T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17514")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1004T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83c6edb2-d423-5e42-82e6-34bc7c24c940")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "1M")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17514")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1004T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17514")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1004T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae5d4025-55c0-564e-bc0a-bfc73a7f1294")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d123efa3-ad0f-4338-8e65-61e6d4d1edcc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "100R")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17408")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1000T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17408")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1000T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ddcfd0c3-4863-4eef-be27-e84240584297")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "79d0c566-7664-4755-b36f-392f6bf6253a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "100R")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17408")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1000T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17408")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1000T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83a512e1-839d-47ff-adf5-e1c53e078418")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "10k")
+			(footprint "FanCtrl:R_0805")
+			(fields
+				(field
+					(name "LCSC") "C17414")
+				(field
+					(name "MPN") "UNI-ROYAL 0805W8F1002T5E")
+				(field
+					(name "Footprint") "FanCtrl:R_0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C17414")
+			)
+			(property
+				(name "MPN")
+				(value "UNI-ROYAL 0805W8F1002T5E")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0f8751b6-8eb1-42f1-85fd-fe3e7a73580e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "AP63205WU-7")
+			(footprint "FanCtrl:TSOT-23-6")
+			(fields
+				(field
+					(name "LCSC") "C2071056")
+				(field
+					(name "MPN") "Diodes AP63205WU-7")
+				(field
+					(name "Footprint") "FanCtrl:TSOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "AP63205")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2071056")
+			)
+			(property
+				(name "MPN")
+				(value "Diodes AP63205WU-7")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3e7067cb-3d16-56f5-a300-1cd3ddab7791")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "OPA2171AIDR")
+			(footprint "FanCtrl:SOIC-8_3.9x4.9mm_P1.27mm")
+			(fields
+				(field
+					(name "LCSC") "C40904")
+				(field
+					(name "MPN") "TI OPA2171AIDR")
+				(field
+					(name "Footprint") "FanCtrl:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "FanCtrl")
+				(part "OPA2171")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C40904")
+			)
+			(property
+				(name "MPN")
+				(value "TI OPA2171AIDR")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32_Fan_Controller")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32_Fan_Controller.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fc0390b9-9dc2-566f-b987-c3e48d296f78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "FanCtrl")
+			(part "AP63205")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AP63205")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "FB")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VIN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "BST")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "Buchse_15")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Buchse_15")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "P1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "P2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "P3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "P4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "P5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "P6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "P7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "P8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "P9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "P10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "P11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "P12")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "P13")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "P14")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "P15")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "C")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "D_Schottky")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "D_TVS")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "Klemme_2")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Klemme_2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "P1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "P2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "Klemme_3")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Klemme_3")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "DQ")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "Klemme_4")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Klemme_4")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "SDA")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SCL")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "L")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "OPA2171")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "OPA2171")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUTA")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-INA")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "+INA")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "V-")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "+INB")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "-INB")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "OUTB")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "V+")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "Qwiic")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Qwiic")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "SDA")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SCL")
+					(type "passive")
+				)
+				(pin
+					(num "MP")
+					(name "MP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "FanCtrl")
+			(part "R")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "METUPowerLab_Fuses_ChipFuses")
+			(part "BSMD1206C-1150T")
+			(description "1.5A Time-Lag Chip Fuse 1206")
+			(docs "https://datasheet.lcsc.com/datasheet/pdf/86a95d06fffe79299a74f0d60816952e.pdf")
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "1.5A")
+				(field
+					(name "Footprint") "METUPowerLab_Fuses_ChipFuses:1206")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/datasheet/pdf/86a95d06fffe79299a74f0d60816952e.pdf")
+				(field
+					(name "Description") "1.5A Time-Lag Chip Fuse 1206")
+				(field
+					(name "Manufacturer") "BHFUSE")
+				(field
+					(name "Manufacturer Number") "BSMD1206C-1150T")
+				(field
+					(name "Current Rating") "1.5A")
+				(field
+					(name "Voltage Rating") "72V")
+				(field
+					(name "Breaking Capacity") "50A @ 72VDC, 150A @ 32VDC, 300A @ 24VDC")
+				(field
+					(name "Resistance - Initial") "216 mOhm")
+				(field
+					(name "Type") "Time-Lag")
+				(field
+					(name "Mounting Type") "Surface Mount")
+				(field
+					(name "Package") "1206 (3216 Metric)")
+				(field
+					(name "Digi-Key Number")
+				)
+				(field
+					(name "Mouser Number")
+				)
+				(field
+					(name "Farnell Number")
+				)
+				(field
+					(name "Özdisan Number")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_FET")
+			(part "AO3400A")
+			(description "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			(docs "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "AO3400A")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf")
+				(field
+					(name "Description") "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_FET")
+			(part "FDS9435A")
+			(description "-5.3A Id, -30V Vds, P-Channel MOSFET, 50mOhm Ron, SO-8")
+			(docs "https://www.onsemi.com/pub/Collateral/FDS9435A-D.PDF")
+			(footprints
+				(fp "SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "FDS9435A")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pub/Collateral/FDS9435A-D.PDF")
+				(field
+					(name "Description") "-5.3A Id, -30V Vds, P-Channel MOSFET, 50mOhm Ron, SO-8")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "G")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "D")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "METUPowerLab_Fuses_ChipFuses")
+			(uri "${METUPOWERLAB_SYMBOLS}/METUPowerLab_Fuses_ChipFuses.kicad_sym")
+		)
+		(library
+			(logical "Transistor_FET")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Supply")
+			(node
+				(ref "J12")
+				(pin "15")
+				(pinfunction "P15_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Supply")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "15")
+				(pinfunction "P15_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "FB_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "+12V")
+			(class "Power")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J13")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "S_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "S_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/12V_IN")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "AO1")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "AO2")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "AOUT_SET1")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "8")
+				(pinfunction "P8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "AOUT_SET2")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "9")
+				(pinfunction "P9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "BST")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "BST_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "DAMPER_EN")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "11")
+				(pinfunction "P11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "DAMPER_G")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "DAMPER_SW")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J13")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "DQ1")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "6")
+				(pinfunction "P6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "DQ_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "DQ2")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "7")
+				(pinfunction "P7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "2")
+				(pinfunction "DQ_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "F1A")
+			(class "Default")
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "F1B")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "+INA_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "F2A")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "F2B")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "+INB_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "FAN_12V")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "5")
+				(pinfunction "D_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "6")
+				(pinfunction "D_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "7")
+				(pinfunction "D_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "8")
+				(pinfunction "D_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "FAN_EN")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "FAN_EN_G")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "FAN_G")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "FB1")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "-INA_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "FB2")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "-INB_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "14")
+				(pinfunction "P14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "14")
+				(pinfunction "P14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "MP")
+				(pinfunction "MP_MP")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "OA1")
+			(class "Default")
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "OUTA_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "OA2")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "OUTB_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "SCL")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "4")
+				(pinfunction "SCL_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "4")
+				(pinfunction "SCL_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "SDA")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "5")
+				(pinfunction "P5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "3")
+				(pinfunction "SDA_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "3")
+				(pinfunction "SDA_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "SW")
+			(class "Supply")
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "SW_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "VIN_B")
+			(class "Supply")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "EN_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "VIN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "V+_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(J11-P1-Pad1)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "1")
+				(pinfunction "P1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(J11-P2-Pad2)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "2")
+				(pinfunction "P2_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(J11-P3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "3")
+				(pinfunction "P3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(J11-P4-Pad4)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "4")
+				(pinfunction "P4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(J11-P5-Pad5)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "5")
+				(pinfunction "P5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(J11-P10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "10")
+				(pinfunction "P10_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(J11-P11-Pad11)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "11")
+				(pinfunction "P11_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(J11-P12-Pad12)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "12")
+				(pinfunction "P12_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(J11-P13-Pad13)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "13")
+				(pinfunction "P13_13")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(J12-P3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "3")
+				(pinfunction "P3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(J12-P4-Pad4)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "4")
+				(pinfunction "P4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(J12-P6-Pad6)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "6")
+				(pinfunction "P6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(J12-P7-Pad7)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "7")
+				(pinfunction "P7_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(J12-P8-Pad8)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "8")
+				(pinfunction "P8_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(J12-P9-Pad9)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "9")
+				(pinfunction "P9_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(J12-P10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "10")
+				(pinfunction "P10_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(J12-P12-Pad12)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "12")
+				(pinfunction "P12_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(J12-P13-Pad13)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "13")
+				(pinfunction "P13_13")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
