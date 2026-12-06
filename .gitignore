@@ -1,0 +1,18 @@
+# Zugangsdaten nie einchecken
+**/secrets.h
+**/config.h
+
+# Arduino-Build
+**/build/
+*.bin
+*.elf
+*.map
+
+# KiCad: lokale Einstellungen, Sperrdateien, Sicherungen
+*.kicad_prl
+*.lck
+*-backups/
+fp-info-cache
+_autosave-*
+*_drc_violations.json
+.history/

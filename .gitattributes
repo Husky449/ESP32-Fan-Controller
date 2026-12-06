@@ -1,0 +1,3 @@
+# Platinendaten byte-genau speichern (keine Umwandlung der Zeilenenden),
+# damit Gerber, Bohrdaten und KiCad-Dateien exakt so bleiben, wie sie exportiert wurden.
+hardware/** -text
